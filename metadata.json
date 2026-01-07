@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of Copy of SkillBridge",
+  "description": "An advanced freelancing learning platform that uses AI-driven assessments, personalized roadmaps, and career mapping to transition students into successful freelancers.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
